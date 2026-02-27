@@ -56,12 +56,15 @@ python export_ncnn.py
 python yolo_realtime_ncnn.py
 ```
 
-### 10. Troubleshooting
+### 9. Troubleshooting
 - If you encounter errors, check:
   - Python version (should be 3.11+)
   - Virtual environment is activated
   - All dependencies are installed
   - Model files are in correct locations
+
+## Credits
+- This project uses the [Ultralytics YOLO](https://github.com/ultralytics/ultralytics) library for model loading, export, and inference.
 
 ## Notes
 - Model files and virtual environment are excluded from this GitHub Repo.
