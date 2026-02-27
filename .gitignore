@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.swo
+*.bak
+*.tmp
+*.log
+
+# Virtual environment
+yolo_env/
+venv/
+ENV/
+
+# Jupyter Notebooks
+*.ipynb
+
+# Model files
+yolo26n.pt
+yolo26n_ncnn_model/*.param
+yolo26n_ncnn_model/*.bin
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Other
+*.so
+*.dll
+*.exe
+*.out
+*.app
+
+# VS Code
+.vscode/
